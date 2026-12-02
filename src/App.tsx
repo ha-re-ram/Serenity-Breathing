@@ -300,7 +300,7 @@ export default function App() {
               <div className="w-4 h-4 bg-white rounded-full animate-pulse" />
             </div>
             <div>
-              <h1 className="text-2xl font-serif text-deep-forest leading-none">Serenity</h1>
+              <span className="block text-2xl font-serif text-deep-forest leading-none">Serenity</span>
               <span className="text-[9px] font-bold text-accent-green opacity-60 uppercase tracking-widest">
                 Breathwork
               </span>

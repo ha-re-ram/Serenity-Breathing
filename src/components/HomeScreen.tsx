@@ -1,5 +1,5 @@
 import { motion } from 'motion/react';
-import { Play, Flame, Sparkles, RefreshCw, CheckCircle2 } from 'lucide-react';
+import { Play, Flame, Sparkles, RefreshCw, CheckCircle2, ChevronDown } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
 import { BreathingMode, BREATHING_MODES, UserProfile } from '../types';
 import MoodCheck from './MoodCheck';
@@ -32,8 +32,10 @@ export default function HomeScreen({
       {/* Header / Stats */}
       <div className="flex justify-between items-center px-2">
         <div>
-          <h1 className="text-3xl font-light text-deep-forest">Hello,</h1>
-          <p className="text-accent-green font-medium">Ready for a breath?</p>
+          <h1 className="text-2xl sm:text-3xl font-light text-deep-forest tracking-tight">
+            Serenity <span className="font-serif italic text-accent-green">Breathing</span>
+          </h1>
+          <p className="text-accent-green font-medium text-sm">Ready for a mindful breath?</p>
         </div>
         <div className="flex gap-3">
           <div
@@ -181,6 +183,48 @@ export default function HomeScreen({
               </CardContent>
             </Card>
           )}
+        </div>
+      </section>
+
+      {/* Breathwork Guide & Frequently Asked Questions (Visible Crawl & User Reference) */}
+      <section aria-labelledby="breathwork-guide-heading" className="mt-4">
+        <div className="flex justify-between items-center mb-3 px-2">
+          <h2 id="breathwork-guide-heading" className="text-xs font-bold text-accent-green/80 uppercase tracking-[2px]">
+            Breathwork Guide &amp; FAQ
+          </h2>
+        </div>
+        <div className="space-y-2.5">
+          {[
+            {
+              q: 'How do you perform Box Breathing (4-4-4-4)?',
+              a: 'Inhale deeply through your nose for 4 seconds, hold gently for 4 seconds, exhale smoothly through your mouth for 4 seconds, and pause on empty for 4 seconds. Used by Navy SEALs and athletes to calm the nervous system and restore focus.',
+            },
+            {
+              q: 'How does the 4-7-8 breathing method help with sleep?',
+              a: 'Popularized by Dr. Andrew Weil, inhale quietly through your nose for 4 seconds, hold for 7 seconds, and exhale softly for 8 seconds. This stimulates the vagus nerve, slows heart rate, and eases you into restorative rest.',
+            },
+            {
+              q: 'What is Coherence Breathing (5-5)?',
+              a: 'Breathing at a steady 5-second inhale and 5-second exhale (6 breaths per minute) synchronizes heart rate, blood pressure, and respiratory rhythms to support Heart Rate Variability (HRV).',
+            },
+            {
+              q: 'Do I need an account or internet connection?',
+              a: 'No. Serenity Breathing is completely free with zero login required. Your sessions, streaks, and custom cycles stay privately on your device and work offline once installed.',
+            },
+          ].map((item) => (
+            <details
+              key={item.q}
+              className="group rounded-[20px] border border-cream/80 bg-card px-4 py-3 text-left transition-all open:border-soft-sage/50"
+            >
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-3 text-xs sm:text-sm font-semibold text-deep-forest">
+                <span>{item.q}</span>
+                <ChevronDown className="w-4 h-4 text-accent-green/60 flex-shrink-0 transition-transform group-open:rotate-180" />
+              </summary>
+              <p className="mt-2.5 text-xs leading-relaxed text-accent-green/85">
+                {item.a}
+              </p>
+            </details>
+          ))}
         </div>
       </section>
 

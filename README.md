@@ -27,6 +27,22 @@ Most meditation apps require mandatory accounts, credit card trials, intrusive t
 
 ---
 
+## 📸 Visual Showcase
+
+<div align="center">
+
+| Desktop Sanctuary | Mobile Sanctuary | Active Breathwork |
+| :---: | :---: | :---: |
+| <img src="screenshots/desktop_home.png" alt="Serenity Breathing Desktop Home Screen" width="380"/> | <img src="screenshots/standard_mobile_home.png" alt="Serenity Breathing Mobile Home Screen" width="190"/> | <img src="screenshots/standard_mobile_session.png" alt="Serenity Breathing Active Breathing Session" width="190"/> |
+
+| Progress & Habit Analytics | Midnight Forest (Dark Mode) |
+| :---: | :---: |
+| <img src="screenshots/desktop_progress.png" alt="Serenity Breathing Progress & Habit Analytics" width="380"/> | <img src="screenshots/interaction_8_dark_mode.png" alt="Serenity Breathing Midnight Forest Dark Mode" width="200"/> |
+
+</div>
+
+---
+
 ## 🎯 Clinically Validated Breathwork Rhythms
 
 Each breathing rhythm in Serenity is built upon peer-reviewed physiological mechanisms:

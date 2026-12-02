@@ -1,0 +1,479 @@
+[
+  {
+    "viewport": {
+      "id": "small_mobile",
+      "name": "Small mobile",
+      "width": 320,
+      "height": 568
+    },
+    "overflow": {
+      "home": {
+        "hasOverflow": false,
+        "docWidth": 320,
+        "winWidth": 320,
+        "excess": 0,
+        "overflowingElements": []
+      },
+      "progress": {
+        "hasOverflow": false,
+        "docWidth": 320,
+        "winWidth": 320,
+        "excess": 0,
+        "overflowingElements": []
+      },
+      "settings": {
+        "hasOverflow": false,
+        "docWidth": 320,
+        "winWidth": 320,
+        "excess": 0,
+        "overflowingElements": []
+      },
+      "session": {
+        "hasOverflow": false,
+        "docWidth": 320,
+        "winWidth": 320,
+        "excess": 0,
+        "overflowingElements": []
+      },
+      "soundModal": {
+        "hasOverflow": false,
+        "docWidth": 320,
+        "winWidth": 320,
+        "excess": 0,
+        "overflowingElements": []
+      }
+    },
+    "screenshots": {
+      "home": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/small_mobile_home.png",
+      "progress": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/small_mobile_progress.png",
+      "settings": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/small_mobile_settings.png",
+      "session": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/small_mobile_session.png",
+      "soundModal": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/small_mobile_sound_modal.png"
+    },
+    "errors": []
+  },
+  {
+    "viewport": {
+      "id": "standard_mobile",
+      "name": "Standard mobile",
+      "width": 375,
+      "height": 812
+    },
+    "overflow": {
+      "home": {
+        "hasOverflow": false,
+        "docWidth": 375,
+        "winWidth": 375,
+        "excess": 0,
+        "overflowingElements": []
+      },
+      "progress": {
+        "hasOverflow": false,
+        "docWidth": 375,
+        "winWidth": 375,
+        "excess": 0,
+        "overflowingElements": []
+      },
+      "settings": {
+        "hasOverflow": false,
+        "docWidth": 375,
+        "winWidth": 375,
+        "excess": 0,
+        "overflowingElements": []
+      },
+      "session": {
+        "hasOverflow": false,
+        "docWidth": 375,
+        "winWidth": 375,
+        "excess": 0,
+        "overflowingElements": []
+      },
+      "soundModal": {
+        "hasOverflow": false,
+        "docWidth": 375,
+        "winWidth": 375,
+        "excess": 0,
+        "overflowingElements": []
+      }
+    },
+    "screenshots": {
+      "home": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/standard_mobile_home.png",
+      "progress": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/standard_mobile_progress.png",
+      "settings": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/standard_mobile_settings.png",
+      "session": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/standard_mobile_session.png",
+      "soundModal": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/standard_mobile_sound_modal.png"
+    },
+    "errors": []
+  },
+  {
+    "viewport": {
+      "id": "large_mobile",
+      "name": "Large mobile",
+      "width": 430,
+      "height": 932
+    },
+    "overflow": {
+      "home": {
+        "hasOverflow": false,
+        "docWidth": 430,
+        "winWidth": 430,
+        "excess": 0,
+        "overflowingElements": []
+      },
+      "progress": {
+        "hasOverflow": false,
+        "docWidth": 430,
+        "winWidth": 430,
+        "excess": 0,
+        "overflowingElements": []
+      },
+      "settings": {
+        "hasOverflow": false,
+        "docWidth": 430,
+        "winWidth": 430,
+        "excess": 0,
+        "overflowingElements": []
+      },
+      "session": {
+        "hasOverflow": false,
+        "docWidth": 430,
+        "winWidth": 430,
+        "excess": 0,
+        "overflowingElements": []
+      },
+      "soundModal": {
+        "hasOverflow": false,
+        "docWidth": 430,
+        "winWidth": 430,
+        "excess": 0,
+        "overflowingElements": []
+      }
+    },
+    "screenshots": {
+      "home": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/large_mobile_home.png",
+      "progress": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/large_mobile_progress.png",
+      "settings": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/large_mobile_settings.png",
+      "session": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/large_mobile_session.png",
+      "soundModal": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/large_mobile_sound_modal.png"
+    },
+    "errors": []
+  },
+  {
+    "viewport": {
+      "id": "tablet",
+      "name": "Tablet",
+      "width": 768,
+      "height": 1024
+    },
+    "overflow": {
+      "home": {
+        "hasOverflow": false,
+        "docWidth": 768,
+        "winWidth": 768,
+        "excess": 0,
+        "overflowingElements": []
+      },
+      "progress": {
+        "hasOverflow": false,
+        "docWidth": 768,
+        "winWidth": 768,
+        "excess": 0,
+        "overflowingElements": []
+      },
+      "settings": {
+        "hasOverflow": false,
+        "docWidth": 768,
+        "winWidth": 768,
+        "excess": 0,
+        "overflowingElements": []
+      },
+      "session": {
+        "hasOverflow": false,
+        "docWidth": 768,
+        "winWidth": 768,
+        "excess": 0,
+        "overflowingElements": []
+      },
+      "soundModal": {
+        "hasOverflow": false,
+        "docWidth": 768,
+        "winWidth": 768,
+        "excess": 0,
+        "overflowingElements": []
+      }
+    },
+    "screenshots": {
+      "home": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/tablet_home.png",
+      "progress": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/tablet_progress.png",
+      "settings": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/tablet_settings.png",
+      "session": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/tablet_session.png",
+      "soundModal": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/tablet_sound_modal.png"
+    },
+    "errors": []
+  },
+  {
+    "viewport": {
+      "id": "laptop",
+      "name": "Laptop",
+      "width": 1366,
+      "height": 768
+    },
+    "overflow": {
+      "home": {
+        "hasOverflow": false,
+        "docWidth": 1366,
+        "winWidth": 1366,
+        "excess": 0,
+        "overflowingElements": []
+      },
+      "progress": {
+        "hasOverflow": false,
+        "docWidth": 1366,
+        "winWidth": 1366,
+        "excess": 0,
+        "overflowingElements": []
+      },
+      "settings": {
+        "hasOverflow": false,
+        "docWidth": 1366,
+        "winWidth": 1366,
+        "excess": 0,
+        "overflowingElements": []
+      },
+      "session": {
+        "hasOverflow": false,
+        "docWidth": 1366,
+        "winWidth": 1366,
+        "excess": 0,
+        "overflowingElements": []
+      },
+      "soundModal": {
+        "hasOverflow": false,
+        "docWidth": 1366,
+        "winWidth": 1366,
+        "excess": 0,
+        "overflowingElements": []
+      }
+    },
+    "screenshots": {
+      "home": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/laptop_home.png",
+      "progress": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/laptop_progress.png",
+      "settings": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/laptop_settings.png",
+      "session": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/laptop_session.png",
+      "soundModal": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/laptop_sound_modal.png"
+    },
+    "errors": []
+  },
+  {
+    "viewport": {
+      "id": "desktop",
+      "name": "Desktop",
+      "width": 1440,
+      "height": 900
+    },
+    "overflow": {
+      "home": {
+        "hasOverflow": false,
+        "docWidth": 1440,
+        "winWidth": 1440,
+        "excess": 0,
+        "overflowingElements": []
+      },
+      "progress": {
+        "hasOverflow": false,
+        "docWidth": 1440,
+        "winWidth": 1440,
+        "excess": 0,
+        "overflowingElements": []
+      },
+      "settings": {
+        "hasOverflow": false,
+        "docWidth": 1440,
+        "winWidth": 1440,
+        "excess": 0,
+        "overflowingElements": []
+      },
+      "session": {
+        "hasOverflow": false,
+        "docWidth": 1440,
+        "winWidth": 1440,
+        "excess": 0,
+        "overflowingElements": []
+      },
+      "soundModal": {
+        "hasOverflow": false,
+        "docWidth": 1440,
+        "winWidth": 1440,
+        "excess": 0,
+        "overflowingElements": []
+      }
+    },
+    "screenshots": {
+      "home": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/desktop_home.png",
+      "progress": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/desktop_progress.png",
+      "settings": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/desktop_settings.png",
+      "session": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/desktop_session.png",
+      "soundModal": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/desktop_sound_modal.png"
+    },
+    "errors": []
+  },
+  {
+    "viewport": {
+      "id": "large_desktop",
+      "name": "Large desktop",
+      "width": 1920,
+      "height": 1080
+    },
+    "overflow": {
+      "home": {
+        "hasOverflow": false,
+        "docWidth": 1920,
+        "winWidth": 1920,
+        "excess": 0,
+        "overflowingElements": []
+      },
+      "progress": {
+        "hasOverflow": false,
+        "docWidth": 1920,
+        "winWidth": 1920,
+        "excess": 0,
+        "overflowingElements": []
+      },
+      "settings": {
+        "hasOverflow": false,
+        "docWidth": 1920,
+        "winWidth": 1920,
+        "excess": 0,
+        "overflowingElements": []
+      },
+      "session": {
+        "hasOverflow": false,
+        "docWidth": 1920,
+        "winWidth": 1920,
+        "excess": 0,
+        "overflowingElements": []
+      },
+      "soundModal": {
+        "hasOverflow": false,
+        "docWidth": 1920,
+        "winWidth": 1920,
+        "excess": 0,
+        "overflowingElements": []
+      }
+    },
+    "screenshots": {
+      "home": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/large_desktop_home.png",
+      "progress": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/large_desktop_progress.png",
+      "settings": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/large_desktop_settings.png",
+      "session": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/large_desktop_session.png",
+      "soundModal": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/large_desktop_sound_modal.png"
+    },
+    "errors": []
+  },
+  {
+    "viewport": {
+      "id": "landscape_small",
+      "name": "Landscape small mobile",
+      "width": 568,
+      "height": 320
+    },
+    "overflow": {
+      "home": {
+        "hasOverflow": false,
+        "docWidth": 568,
+        "winWidth": 568,
+        "excess": 0,
+        "overflowingElements": []
+      },
+      "progress": {
+        "hasOverflow": false,
+        "docWidth": 568,
+        "winWidth": 568,
+        "excess": 0,
+        "overflowingElements": []
+      },
+      "settings": {
+        "hasOverflow": false,
+        "docWidth": 568,
+        "winWidth": 568,
+        "excess": 0,
+        "overflowingElements": []
+      },
+      "session": {
+        "hasOverflow": false,
+        "docWidth": 568,
+        "winWidth": 568,
+        "excess": 0,
+        "overflowingElements": []
+      },
+      "soundModal": {
+        "hasOverflow": false,
+        "docWidth": 568,
+        "winWidth": 568,
+        "excess": 0,
+        "overflowingElements": []
+      }
+    },
+    "screenshots": {
+      "home": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/landscape_small_home.png",
+      "progress": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/landscape_small_progress.png",
+      "settings": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/landscape_small_settings.png",
+      "session": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/landscape_small_session.png",
+      "soundModal": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/landscape_small_sound_modal.png"
+    },
+    "errors": []
+  },
+  {
+    "viewport": {
+      "id": "landscape_mobile",
+      "name": "Landscape mobile",
+      "width": 812,
+      "height": 375
+    },
+    "overflow": {
+      "home": {
+        "hasOverflow": false,
+        "docWidth": 812,
+        "winWidth": 812,
+        "excess": 0,
+        "overflowingElements": []
+      },
+      "progress": {
+        "hasOverflow": false,
+        "docWidth": 812,
+        "winWidth": 812,
+        "excess": 0,
+        "overflowingElements": []
+      },
+      "settings": {
+        "hasOverflow": false,
+        "docWidth": 812,
+        "winWidth": 812,
+        "excess": 0,
+        "overflowingElements": []
+      },
+      "session": {
+        "hasOverflow": false,
+        "docWidth": 812,
+        "winWidth": 812,
+        "excess": 0,
+        "overflowingElements": []
+      },
+      "soundModal": {
+        "hasOverflow": false,
+        "docWidth": 812,
+        "winWidth": 812,
+        "excess": 0,
+        "overflowingElements": []
+      }
+    },
+    "screenshots": {
+      "home": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/landscape_mobile_home.png",
+      "progress": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/landscape_mobile_progress.png",
+      "settings": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/landscape_mobile_settings.png",
+      "session": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/landscape_mobile_session.png",
+      "soundModal": "/home/ha-re-ram/Projects/Serenity-Breathing/screenshots/landscape_mobile_sound_modal.png"
+    },
+    "errors": []
+  }
+]
